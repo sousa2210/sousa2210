@@ -1,4 +1,4 @@
-Oi! Eu sou Vinicio Sousa Santiago 👋. Sou Estudando de Desenvolvimento de Apps Mobile 
+Oi! Eu sou Vinicio Sousa Santiago 👋. Python Backend Developer | FastAPI | REST APIs | Software Engineering Student
 
 
 
